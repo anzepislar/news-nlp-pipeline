@@ -1,0 +1,11 @@
+Input: "OpenAI releases a new robotics API"
+Prediction: tech
+
+Input: "Economists warn of rising inflation in Europe"
+Prediction: business
+
+Input: "New study reports breakthrough in cancer detection"
+Prediction: research
+
+Input: "Doctors warn population about winter flu surge"
+Prediction: health

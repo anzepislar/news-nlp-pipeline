@@ -1,0 +1,15 @@
+Accuracy: 1.00
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    business       1.00      1.00      1.00        21
+      health       1.00      1.00      1.00        15
+    research       1.00      1.00      1.00        23
+        tech       1.00      1.00      1.00        21
+
+Confusion Matrix:
+[[21  0  0  0]
+ [ 0 15  0  0]
+ [ 0  0 23  0]
+ [ 0  0  0 21]]
