@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# MacOS files
+.DS_Store
+
+# Python model files
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# Models folder (optional: remove if you want .pkl saved)
+models/
